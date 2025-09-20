@@ -1,0 +1,57 @@
+## Ignore Visual Studio build folders
+bin/
+obj/
+
+## Ignore user-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Ignore build results
+*.dll
+*.exe
+*.app
+*.log
+
+## Ignore VS Code settings (if used)
+.vscode/
+
+## Ignore NuGet packages
+*.nupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## Ignore temporary files
+*.tmp
+*.temp
+
+## Ignore ReSharper files
+*.DotSettings.user
+
+## Ignore publish output
+*.publishsettings
+
+## Ignore Mac files
+.DS_Store
+
+## Ignore Rider IDE settings
+.idea/
+
+## Ignore local database files
+*.mdf
+*.ldf
+
+## Ignore compiled source
+*.class
+
+## Ignore generated files
+Generated_Code/
+
+## Ignore test results
+TestResults/
+
+## Ignore .NET Core
+.vs/
